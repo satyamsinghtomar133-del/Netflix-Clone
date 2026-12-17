@@ -1,0 +1,37 @@
+[
+    {
+        "id" : 1,
+        "img" : "../public/img/warmachine.jpg",
+        "link" : ""
+    },
+    {
+        "id" : 2 ,
+        "img" : "../public/img/animal.jpg",
+        "link" : ""
+    },
+    {
+        "id" : 3,
+        "img" : "../public/img/aliens in the attic.jpg",
+        "link" : ""
+    },
+    {
+        "id" : 4,
+        "img" : "../public/img/swapped.jpg",
+        "link" : ""
+    },
+    {
+        "id" : 5,
+        "img" : "../public/img/red notice.jpg",
+        "link" : ""
+    },
+    {
+        "id" : 6,
+        "img" : "../public/img/Gladiator 2.jpg",
+        "link" : ""
+    },
+    {
+        "id" : 7,
+        "img" : "../public/img/the adam porject.webp",
+        "link" : ""
+    }
+]

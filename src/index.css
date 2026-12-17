@@ -1,0 +1,25 @@
+*{
+  margin:  0;
+  padding: 0;
+     box-sizing: border-box;
+}
+body{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+.container{
+  margin:0 9rem;
+}
+.heading{
+  font-weight: 800;
+}
+.heading:hover{
+  color: rgb(80, 80, 80);
+}
+p{
+  font-weight: 400;
+}

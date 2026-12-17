@@ -1,0 +1,74 @@
+.movies-Container{
+    position: relative;
+    width: 100%;
+    margin-top: 1rem;
+    ul{
+        display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 0 25px 15px 0px;
+    scrollbar-width: none;
+    list-style: none;
+    }
+}
+.trendingcard {
+    position: relative;
+    min-width: 225px;
+    height: 315px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+.box-movie img{
+     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+.trendingcard:hover img {
+    transform: scale(1.05);
+}
+.nxt-btn{
+position: absolute;
+right: 0;
+top: 50%;
+transform: translateY(-50%);
+height: 8rem;
+width: 1.3rem;
+background: rgba(40, 40, 40, 0.9);
+color: white;
+border: none;
+border-radius: 10px;
+ cursor: pointer;
+    /* z-index: 1; */
+}
+.nxt-btn:hover {
+    background: rgba(80, 80, 80, 0.9);
+}
+
+/*! media Queries */
+@media (width <=1250px) {
+    .movies-Container{
+        /* padding: 0 20px 10px 0; */
+      ul{
+        gap: 28px;
+      }
+    }
+    .trendingcard {
+    min-width: 150px;
+    height: 200px;
+}
+}
+@media (width<=950px) {
+    .movies-Container{
+        /* padding: 0 10px 15px; */
+         ul{
+        gap: 20px;
+      }
+    }
+ .trendingcard {
+    min-width: 100px;
+    height: 200px;
+ }
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "name": "Lovely Runner",
+    "id": "lovely-runner",
+    "img_url": "../public/img/lr.webp",
+    "rating": "9.8",
+    "description": "Im Sol travels back in time to prevent the tragic fate of her favorite star, Ryu Sun Jae.",
+    "cast": ["Kim Hye Yoon", "Byeon Woo Seok", "Song Geon Hee"],
+    "genre": ["Romantic,Comedy", "Fantasy"],
+    "watch_url": "https://www.viki.com/tv/40466c-lovely-runner"
+  },
+  {
+    "name": "Stranger Things",
+    "id": "stranger-things",
+    "img_url": "../public/img/st.jpg",
+    "rating": "8.7",
+    "description": "A group of young friends witness supernatural forces and secret government exploits.",
+    "cast": ["Winona Ryder", "David Harbour", "Millie Bobby"],
+    "genre": ["Drama", "Fantasy", "Horror"],
+    "watch_url": "https://www.netflix.com/title/80057281"
+  },
+  {
+    "name": "The Witcher",
+    "id": "the-witcher",
+    "img_url": "../public/img/tw.webp",
+    "rating": "8.2",
+    "description": "Geralt of Rivia, a mutated monster-hunter for hire, journeys toward his destiny in a turbulent world.",
+    "cast": ["Henry Cavill", "Anya Chalotra", "Freya Allan"],
+    "genre": ["Action", "Adventure", "Drama"],
+    "watch_url": "https://www.netflix.com/title/80189685"
+  },
+  {
+    "name": "Money Heist",
+    "id": "money-heist",
+    "img_url": "../public/img/mh.jpg",
+    "rating": "8.3",
+    "description": "A criminal mastermind who goes by 'The Professor' plans the biggest heist in recorded history.",
+    "cast": ["Úrsula Corberó", "Álvaro Morte", "Itziar Ituño"],
+    "genre": ["Action", "Crime", "Drama"],
+    "watch_url": "https://www.netflix.com/title/80192098"
+  },
+  {
+    "name": "The Crown",
+    "id": "the-crown",
+    "img_url": "../public/img/tc.webp",
+    "rating": "8.6",
+    "description": "Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the 20th century.",
+    "cast": ["Claire Foy", "Olivia Colman", "Imelda Staunton"],
+    "genre": ["Biography", "Drama", "History"],
+    "watch_url": "https://www.netflix.com/title/80025678"
+  },
+  {
+    "name": "Squid Game",
+    "id": "squid-game",
+    "img_url":"../public/img/sg.webp",
+    "rating": "8.1",
+    "description": "Hundreds of cash-strapped contestants accept an invitation to compete in children's games for a tempting prize, but the stakes are deadly.",
+    "cast": ["Lee Jung-jae", "Park Hae-soo", "Wi Ha-joon"],
+    "genre": ["Action", "Drama", "Mystery"],
+    "watch_url": "https://www.netflix.com/title/81040344"
+  },
+  {
+    "name": "Queen of Tears",
+    "id": "queen-of-tears",
+    "img_url": "../public/img/qot.jpg",
+    "rating": "8.9",
+    "description": "A gripping tale of love, loss, and resilience set against the backdrop of a war-torn nation.",
+    "cast": ["Kim Soo Hyun", "Kim Ji Won"],
+    "genre": ["Drama", "Romance"],
+    "watch_url": "https://www.viki.com/tv/23456789c-queen-of-tears"
+  },
+  {
+    "name": "War Machine",
+    "id": "war-machine",
+    "img_url": "../public/img/warmachine.jpg",
+    "rating": "6.2",
+    "description": "During an intense Army Ranger training exercise, an elite group of soldiers encounters a mysterious alien killing machine. They must fight for survival against a powerful extraterrestrial threat.",
+    "cast": ["Alan Ritchson", "Dennis Quaid", "Stephan James"],
+    "genre": ["Action", "Sci-Fi", "Thriller"],
+    "watch_url": ""
+  },
+  {
+    "name": "Animals",
+    "id": "animals",
+    "img_url": "../public/img/animal.jpg",
+    "rating": "5.4",
+    "description": "A mayoral candidate and his wife face a desperate situation when their son is kidnapped. While arranging the ransom, they uncover dangerous secrets and make difficult decisions to save him.",
+    "cast": ["Ben Affleck", "Kerry Washington"],
+    "genre": ["Crime", "Thriller"],
+    "watch_url": ""
+  },
+  {
+    "name": "Aliens in the attic",
+    "id": "aliens-in-the-attic",
+    "img_url": "../public/img/aliens in the attic.jpg",
+    "rating": "5.5",
+    "description": "A group of children discovers that aliens have invaded their vacation home. They must work together to stop the aliens from carrying out their dangerous plan to take over Earth.",
+    "cast": ["Carter Jenkins", "Ashley Tisdale"],
+    "genre": ["Adventure", "Comedy", "Family", "Sci-Fi", "Fantasy"],
+    "watch_url": ""
+  },
+  {
+    "name": "Gladiator2",
+    "id": "Gladiator-2",
+    "img_url": "../public/img/Gladiator 2.jpg",
+    "rating": "8.9",
+    "description": "Lucius is forced into the brutal Roman Colosseum after his home is conquered. He fights as a gladiator while seeking revenge and trying to restore Rome's glory.",
+    "cast": ["Paul Mescal", "Pedro Pascal"],
+    "genre": ["Action", "Adventure", "Drama"],
+    "watch_url": ""
+  },
+  {
+    "name": "Swapped",
+    "id": "swapped",
+    "img_url": "../public/img/swapped.jpg",
+    "rating": "8.7",
+    "description": "A tiny woodland creature and a majestic bird magically swap bodies. They must overcome their differences and work together to survive an exciting adventure.",
+    "cast": ["Michael B. Jordan", "Juno Temple"],
+    "genre": ["Animation", "Adventure", "Comedy"],
+    "watch_url": ""
+  },
+  {
+    "name": "The Adam Project",
+    "id": "the-adam-project",
+    "img_url": "../public/img/the adam porject.webp",
+    "rating": "8.0",
+    "description": "A time-travelling pilot accidentally lands in the past and meets his younger self. Together, they embark on a mission to save the future while reconnecting with their family.",
+    "cast": ["Ryan Reynolds", "Walker Scobel"],
+    "genre": ["Sci-Fi", "Action", "Adventure"],
+    "watch_url": ""
+  }
+]

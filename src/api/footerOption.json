@@ -1,0 +1,77 @@
+[
+{
+    "id" : 1,
+    "heading":"FAQ",
+    "link": "https://help.netflix.com/en/node/412"
+},
+{
+    "id" : 2,
+    "heading":"Help Centre",
+    "link": "https://help.netflix.com/en"
+},
+{
+    "id" : 3,
+    "heading": " Account",
+    "link": ""
+},
+{
+    "id" : 4,
+    "heading": "Media Centre",
+    "link": "https://media.netflix.com/en/"
+},
+{
+    "id" : 5,
+    "heading": "Investor Relations",
+    "link": "https://ir.netflix.net/ir-overview/profile/default.aspx"
+},
+{
+    "id" : 6,
+    "heading": " Jobs",
+    "link": "https://jobs.netflix.com/"
+},
+{
+    "id" : 7,
+    "heading": "Ways to Watch",
+    "link": "https://help.netflix.com/en/node/14361"
+},
+{
+    "id" :8 ,
+    "heading": " Terms of Use",
+    "link": "https://help.netflix.com/legal/termsofuse"
+},
+{
+    "id" : 9,
+    "heading": "Privacy",
+    "link": "https://help.netflix.com/legal/privacy"
+},
+{
+    "id" : 10,
+    "heading": "Cookie Preferences",
+    "link": ""
+},
+{
+    "id" : 11,
+    "heading": " Corporate Information",
+    "link": "https://help.netflix.com/en/node/134094"
+},
+{
+    "id" : 12,
+    "heading": "Contact Us",
+    "link": "https://help.netflix.com/en/contactus"
+},
+{
+    "id" : 13,
+    "heading": " Speed Test",
+    "link": "https://fast.com/"
+},
+{
+    "id" : 14,
+    "heading": "Legal Notices",
+    "link": "https://help.netflix.com/legal/notices"
+},
+{
+    "id" : 15,
+     "heading": "Only on Netflix",
+    "link": "https://www.netflix.com/in/browse/genre/839338"
+}
+]

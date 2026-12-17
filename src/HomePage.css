@@ -1,0 +1,339 @@
+.body-container{
+    background-image: url("./public/img/netflix-background.jpg");
+    background-size: cover  ;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;
+    background-position: center;
+    color: white;
+}
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+.mid-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh; 
+}
+.netflix-logo{
+    height: 100px;
+    width: 150px;
+    background-image: url("./public/img/netflixlogo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0.5rem;
+}
+.net-option{
+     display: flex;
+     align-items: center;
+}
+.lang-box{
+     display: flex;
+    align-items: center;
+    /* gap: 8px; */
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    width: fit-content;
+   /* align-content: center; */
+}
+.lang-box select {
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    padding: 5px;
+    cursor: pointer;
+    
+    option{
+        color: black;
+        background: white;
+    }
+}
+.sign{
+    height: 2.5rem;
+    width: 5rem;
+    background-color: red;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-left: .5rem;
+    border-radius: .4rem;
+    border: none;
+
+}
+
+body{
+    color: white;
+    background-color: black;
+}
+.heading-data{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 27rem;
+}
+.main-heading{
+    font-size: 3rem;
+
+}
+.fst-para{
+    padding: 1rem 0 1rem 0;
+    font-size: medium;
+    font-weight: 450;
+}
+.data-box{
+    padding-bottom: .5rem;
+    text-align: center;
+    /* line-height: 2rem; */
+}
+.tech-div{
+    display: flex;
+    /* flex-direction: flex-start; */
+}
+.inp-email{
+    height: 2.5rem;
+    width: 18rem;
+   border: white .1rem solid;
+   border-radius: .2rem;
+   background-color: transparent;
+    color: white;
+}
+.inp-email::placeholder{
+    color: white;padding-left: .3rem;
+}
+.btn{
+    height: 2.5rem;
+    width: 10rem;
+    background-color: red;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-left: .5rem;
+    border-radius: .4rem;
+    border: none;
+}
+.sec{
+    padding: 3rem ;
+    /* margin: 0 6rem 0 6rem ; */
+}
+/* .info-sec{
+    margin: auto;
+
+} */
+.card-grid{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 1rem;
+  list-style: none;
+  margin-top: 1rem;
+  
+}
+.list{
+   position: relative;
+    background-color: rgb(26, 26, 54);
+    height: 18rem;
+    border-radius: .4rem;
+    color: white;
+    padding: 1rem ;
+    
+}
+.iconsStyle{
+    position: absolute;
+    right: 10px;
+    bottom: -.5rem;
+    font-size: 4rem;
+}
+.Qns-container{
+    margin-top: .5rem;
+}
+.QuestionData{
+    list-style-type: none;
+    /* margin: 1rem; */
+
+}
+.qns-btn{
+ background-color: rgb(51, 49, 49);
+  color: white;
+  padding: 20px 20px;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+  width: 100%;
+  text-align: start;
+}
+.qns-btn:hover{
+    background-color: rgb(68, 63, 63);
+}
+.answerData{
+    background-color: rgb(51, 49, 49);
+    border: solid 1px black;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    padding: 1rem;
+    
+
+}
+.foot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 3rem;
+}
+.footer{
+    margin-top: 1rem;
+}
+.moreOption {
+    margin-top: 1rem;
+
+ ul{
+    display: grid;
+  grid-template-columns: repeat(4,1fr);
+ list-style-type: none;
+ margin-bottom: 1rem;
+ 
+ gap: 1rem;
+ a{
+    color: rgb(199, 193, 193);
+ }
+}
+}
+.down{
+    margin-top: 1rem;
+    
+        color: rgb(143, 145, 145);
+    
+}
+
+    /*! media queries */
+
+@media (width<= 1250px) {
+    .card-grid{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: .8rem;
+}
+p{
+    padding-top: 1rem;
+}
+.data-box{
+    & h1{
+        font-size: 2rem;
+    }
+}
+.moreOption {
+    margin-top: 1rem;
+
+ ul{
+    display: grid;
+  grid-template-columns: repeat(3,1fr);
+ margin-bottom: 1rem;
+ gap: 1rem;
+}
+}
+}
+@media (width<=950px) {
+ .card-grid{
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  gap: .8rem;
+    }
+    .moreOption {
+    margin-top: 1rem;
+
+ ul{
+    display: grid;
+  grid-template-columns: repeat(2,1fr);
+ }
+}
+}
+@media (width<=600px) {
+    .moreOption {
+    margin-top: 1rem;
+
+ ul{
+    display: grid;
+  grid-template-columns: repeat(1,1fr);
+}
+}
+/* .lang{
+    height: 2.5rem;
+    width: auto;
+    font-weight: 500;
+    font-size: .5rem;
+} */
+.sign{
+    height: 2rem;
+    width: 4rem;
+    font-weight: 700;
+    font-size: .7rem;
+    margin-left: .5rem;
+}
+.answerData{
+    padding: .5rem;
+}
+    
+}
+
+@media(width<= 768px){
+    .body-container{
+    background-image: url("./public/img/netflix-background.jpg");
+    background-size: cover  ;
+    background-repeat: no-repeat;
+    min-height: 70vh;
+    width: 100%;
+}
+.netflix-logo{
+    height: 70px;
+}
+.data-box{
+     /* h2{
+        font-size: 1rem;
+        line-height: 2rem;
+    } */
+    h1{
+        font-size: 2rem;
+
+    }
+}
+.answerData{
+    font-size: 1rem;
+}
+.inp-email{
+    height: 2.5rem;
+    width: 15rem;
+}
+.btn{
+    height: 2.5rem;
+    width: 8rem;
+    font-size: .8rem;
+}
+}
+@media (width<= 620px) {
+.netflix-logo{
+    height: 60px;
+}
+.data-box{
+    & h1{
+        font-size: 1.5rem;
+    }
+}
+.inp-email{
+    height: 2rem;
+    width: 14rem;
+}
+.btn{
+    height: 2.2rem;
+    width: 7rem;
+    font-size: .6rem;
+}
+}
