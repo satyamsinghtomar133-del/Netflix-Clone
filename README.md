@@ -1,16 +1,48 @@
-# React + Vite
+🎬 Netflix Clone – React.js
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Netflix-inspired movie streaming web application built using React.js. This project replicates the look and feel of Netflix, featuring a modern user interface, movie and series listings, trending sections, and interactive components.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🎥 Netflix-inspired user interface.
 
-## React Compiler
+🏠 Home page with attractive banner section.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔥 Trending movies and web series section.
 
-## Expanding the ESLint configuration
+🎞️ Movie and series cards with images.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔍 Search functionality to filter movies and series.
+
+📱 Responsive design for different screen sizes.
+
+🧭 Navigation between pages using React Router.
+
+🌐 Dynamic content rendering using API data.
+
+🛠️ Technologies Used
+
+React.js – Frontend library.
+
+JavaScript (ES6+) – Application functionality.
+
+HTML5 – Website structure.
+
+CSS3 – Styling and responsive layouts.
+
+React Router DOM – Navigation and routing.
+
+REST API – Fetching movie or series data.
+ Project Objective
+
+The main objective of this project is to improve practical knowledge of React.js, component-based architecture, React Router, API integration, JavaScript, and responsive web development by building a real-world-inspired streaming platform interface.
+
+👨‍💻 Author
+
+Satyam Singh Tomar
+
+GitHub: (https://github.com/satyamsinghtomar133-del)
+
+⚠️ Disclaimer
+
+This project is created for educational and portfolio purposes only. It is not affiliated with or endorsed by Netflix. Netflix is a registered trademark of its respective owner.
